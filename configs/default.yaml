@@ -1,0 +1,28 @@
+project: zaitoon-charcoal-receptionist
+restaurant_name: Zaitoon & Charcoal Bistro
+knowledge_file: data/knowledge.json
+dialogues:
+  train: data/dialogues_train.jsonl
+  val: data/dialogues_val.jsonl
+  test: data/dialogues_test.jsonl
+sft:
+  train: data/sft_v2_train.jsonl
+  val: data/sft_v2_val.jsonl
+  test: data/sft_v2_test.jsonl
+training:
+  base_model: Qwen/Qwen2.5-0.5B-Instruct
+  lora_r: 16
+  lora_alpha: 32
+  epochs: 2
+  lr: 2.0e-4
+  seed: 42
+  max_seq_length: 2048
+evaluation:
+  metrics:
+    - tool_call_accuracy
+    - booking_success_rate
+    - hallucination_rate
+    - correct_handoff_rate
+demo:
+  framework: gradio
+  port: 7860

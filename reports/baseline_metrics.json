@@ -1,0 +1,11 @@
+{
+  "n_examples": 83,
+  "tool_call_accuracy": 0.5277777777777778,
+  "tool_total": 72,
+  "booking_success_rate": 0.25925925925925924,
+  "booking_total": 27,
+  "correct_handoff_rate": 0.9879518072289156,
+  "handoff_total": 83,
+  "hallucination_rate": 0.0,
+  "model": "baseline-rules-v1"
+}

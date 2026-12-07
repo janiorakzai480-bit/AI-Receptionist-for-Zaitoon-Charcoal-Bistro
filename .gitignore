@@ -1,0 +1,72 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Model weights and checkpoints
+/weights/
+
+# Training outputs
+runs/
+wandb/
+logs/
+outputs/
+checkpoints/
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*backup*
+*.bak
+*.old
+*.orig
+
+# Old restaurant branding
+*spice_garden*
+
+# Private restaurant knowledge and source data
+/data/knowledge.json
+/data/zaitoon_restaurant_source.json
+/data/bookings.db
+
+# Exclude all datasets by default
+/data/*
+
+# Allow only reviewed V2 datasets
+!/data/dialogues_v2_train.jsonl
+!/data/dialogues_v2_val.jsonl
+!/data/dialogues_v2_test.jsonl
+!/data/sft_v2_train.jsonl
+!/data/sft_v2_val.jsonl
+!/data/sft_v2_test.jsonl
+
+# Historical source-code snapshots — keep private
+/src/app/receptionist_before_*.py
+/src/app/system_prompt_before_*.py
+/src/tools/bookings_before_*.py
